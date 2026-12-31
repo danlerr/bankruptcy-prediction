@@ -37,7 +37,7 @@ The goal is to predict whether a company will go bankrupt based on its financial
 Recommended version: Python 3.12.
 
 ```bash
-git clone https://github.com/danlerr/DataAnalytics_project.git
-cd DataAnalytics_project
+git clone https://github.com/danlerr/bankruptcy-prediction.git
+cd bankruptcy-prediction
 python -m pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn ipykernel
 ```
