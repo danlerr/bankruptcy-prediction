@@ -1,40 +1,40 @@
-# Previsione della bancarotta aziendale
+# Corporate Bankruptcy Prediction
 
-Progetto per il corso di *Data Analytics and Data Driven Decision* (Università dell'Aquila).
+Project for the *Data Analytics and Data Driven Decision* course (University of L'Aquila).
 
-L'obiettivo è prevedere se un'azienda fallirà a partire dai suoi indicatori di bilancio. È un problema di classificazione binaria.
+The goal is to predict whether a company will go bankrupt based on its financial indicators. It is a binary classification problem.
 
 ## Dataset
 
-[Taiwanese Bankruptcy Prediction](https://archive.ics.uci.edu/dataset/572/taiwanese+bankruptcy+prediction) (UCI Machine Learning Repository), con dati del Taiwan Economic Journal dal 1999 al 2009.
+[Taiwanese Bankruptcy Prediction](https://archive.ics.uci.edu/dataset/572/taiwanese+bankruptcy+prediction) (UCI Machine Learning Repository), with data from the Taiwan Economic Journal from 1999 to 2009.
 
-- **Righe:** 6819, ognuna con i dati di bilancio di un'azienda in un certo anno
-- **Colonne:** 95 indicatori finanziari e il target
-- **Target (`Bankrupt?`):** 1 se l'azienda è fallita, 0 se non è fallita
-- **Sbilanciamento:** le aziende fallite sono 220, il 3,2% del totale
+- **Rows:** 6819, each with the financial data of one company in a given year
+- **Columns:** 95 financial indicators and the target
+- **Target (`Bankrupt?`):** 1 if the company went bankrupt, 0 otherwise
+- **Class imbalance:** 220 companies went bankrupt, 3.2% of the total
 
-## Contenuto del repository
+## Repository contents
 
-| File | Contenuto |
+| File | Contents |
 |---|---|
-| [`data/data.csv`](data/data.csv) | il dataset |
-| [`docs/dataset_description.md`](docs/dataset_description.md) | descrizione del dataset |
-| [`docs/project_work_guidelines.md`](docs/project_work_guidelines.md) | linee guida del progetto |
-| [`main.ipynb`](main.ipynb), | notebook di lavoro: esplorazione dei dati e prove sui modelli |
+| [`data/data.csv`](data/data.csv) | the dataset |
+| [`docs/dataset_description.md`](docs/dataset_description.md) | dataset description |
+| [`docs/project_work_guidelines.md`](docs/project_work_guidelines.md) | project guidelines |
+| [`src/main.ipynb`](src/main.ipynb) | main notebook with the analysis |
 
-## Struttura dell'analisi
+## Analysis structure
 
-1. Descrizione del dataset
-2. Pulizia dei dati
-3. Analisi esplorativa
-4. Analisi principale: obiettivo e metodi
-5. Sintesi dei risultati
-6. Risultati dettagliati
-7. Conclusioni
+1. Dataset description
+2. Data cleaning
+3. Exploratory analysis
+4. Main analysis: objective and methods
+5. Summary of the results
+6. Detailed results
+7. Conclusions
 
-## Come eseguire i notebook
+## How to run the notebooks
 
-Versione consigliata: Python 3.12.
+Recommended version: Python 3.12.
 
 ```bash
 git clone https://github.com/danlerr/DataAnalytics_project.git
